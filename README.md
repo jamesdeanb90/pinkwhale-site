@@ -12,3 +12,12 @@ Static HTML + CSS, no JavaScript, no build step, no trackers, self-hosted fonts.
 
 Preview: open `index.html` in a browser, or `python3 -m http.server` in this folder.
 Build notes: `/workspace/chill-whale-hq/pinkwhale-site-build-notes.md` (on the shared box).
+
+## Official socials
+
+- X: https://x.com/Jamesdeanburto2
+- Telegram: https://t.me/PinkWhaleCommunity
+- Instagram: https://www.instagram.com/pinkwhalepod (`@pinkwhalepod`) — canonical official account (James, 29 Nov 2026)
+- TikTok: https://www.tiktok.com/@jamesdeanb90
+- Linktree: https://linktr.ee/Jamesdeanb90
+
