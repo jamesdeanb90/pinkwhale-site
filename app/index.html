@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pink Pod: the app — Chill Whale Token</title>
+<meta name="description" content="Pink Pod, the holder app for the Pink Whale Pod. Early preview. Still being built in public.">
+<meta name="theme-color" content="#07040e">
+<link rel="canonical" href="https://pinkwhalepod.app/app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chill Whale Token">
+<meta property="og:title" content="Pink Pod: the app">
+<meta property="og:description" content="Early preview of the Pink Pod app. Still being built in public.">
+<meta property="og:url" content="https://pinkwhalepod.app/app/">
+<meta property="og:image" content="https://pinkwhalepod.app/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chill Whale Token artwork beside the words: Pink Pod, the app.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pink Pod: the app">
+<meta name="twitter:description" content="Early preview of the Pink Pod app. Still being built in public.">
+<meta name="twitter:image" content="https://pinkwhalepod.app/img/og.png">
+<link rel="icon" href="/img/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/poppins-800.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="hero panel-wrap app-hero">
+  <div class="hero-panel">
+    <span class="tag">Chill Whale Token · $PINK</span>
+    <img class="hero-whale" src="/img/pink-whale.webp" alt="Chill Whale Token artwork" width="1024" height="1024">
+    <h1>Pink Pod: the app</h1>
+    <p class="note">Early preview. Still being built in public.</p>
+    <div class="hero-actions">
+      <a class="hero-cta" href="https://zest-shale-beam-fleet.grok.me/" target="_blank" rel="noopener">Open the live preview</a>
+    </div>
+  </div>
+  <nav class="chips" aria-label="Find us">
+    <a class="chip" href="/"><b>Home</b> pinkwhalepod.app</a>
+    <a class="chip" href="https://t.me/PinkWhaleCommunity" target="_blank" rel="noopener"><b>Telegram</b> Pink Whale Community</a>
+    <a class="chip" href="https://www.instagram.com/pinkwhalepod" target="_blank" rel="noopener"><b>Instagram</b> @pinkwhalepod</a>
+  </nav>
+</header>
+
+<main>
+<section class="section" id="today">
+  <h2>What you can do today</h2>
+  <p class="lede">This is the Pink Pod app for the Pink Whale Pod. Some screens are open to anyone. A few are for holders of $PINK.</p>
+  <ul class="app-list">
+    <li><b>Learn</b> Plain-English crypto lessons are in the app, including Bitcoin, Ethereum, Solana and how a liquidity pool works.</li>
+    <li><b>Chart and terminal</b> Watch the $PINK chart and tape. Drag to move the chart. This is not a call to buy or sell.</li>
+    <li><b>Swap in your wallet</b> Swap SOL for $PINK through Jupiter, in your own wallet. The pod adds no fee. Jupiter and network fees apply.</li>
+    <li><b>Daily game</b> For holders: tap the whale, keep a streak, and climb the month. Points are for fun, not money.</li>
+    <li><b>More for holders</b> Chat, a token check, whale rankings, price alerts, and a liquidity explainer are in the pod. A small lock marks the screens that need a holding.</li>
+    <li><b>Pre-order shop</b> <span class="soon">Coming</span> A pre-order shop is in the code, not in the live preview yet. Nothing is for sale, and no prices are listed.</li>
+  </ul>
+</section>
+
+<section class="section" id="open">
+  <div class="block">
+    <h3>Open the preview</h3>
+    <p>The live preview runs in a public Grok room. It is an early build, not a finished product.</p>
+    <a class="btn" href="https://zest-shale-beam-fleet.grok.me/" target="_blank" rel="noopener">Open the live preview</a>
+    <p class="mint mint-copy">
+      <span>Contract address</span>
+      <code id="ca">C5rESMoTgMwPyzyWMaaMyvX41h9FADR7w3fhTn76pump</code>
+      <button type="button" class="copy-btn" data-copy="C5rESMoTgMwPyzyWMaaMyvX41h9FADR7w3fhTn76pump">Copy</button>
+    </p>
+    <p class="nfa">This is not financial advice. Do your own research. $PINK is a meme coin. You can lose all of the money you put in. Never share a seed phrase, private key, or wallet recovery information.</p>
+    <p class="roadmap"><a href="/">Back to the home page</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p class="split">Chill Whale Token / $PINK / Pink Whale Pod / Pink Pod. Marks: CHILL WHALE™ and PINK WHALE™. This page is about the app only. It is not an offer to sell anything.</p>
+  <ul class="foot-links">
+    <li><a href="/">Home</a></li>
+    <li><a href="https://t.me/PinkWhaleCommunity" target="_blank" rel="noopener">Telegram</a></li>
+    <li><a href="https://discord.gg/zwG5vYfAF" target="_blank" rel="noopener">Discord</a></li>
+    <li><a href="https://www.tiktok.com/@jamesdeanb90" target="_blank" rel="noopener">TikTok</a></li>
+    <li><a href="https://x.com/Jamesdeanburto2" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.instagram.com/pinkwhalepod" target="_blank" rel="noopener">Instagram</a></li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  document.querySelectorAll(".copy-btn").forEach(function (btn) {
+    var label = btn.textContent;
+    btn.addEventListener("click", function () {
+      var value = btn.getAttribute("data-copy") || "";
+      function done(ok) {
+        btn.textContent = ok ? "Copied" : "Copy failed";
+        setTimeout(function () { btn.textContent = label; }, 1600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value).then(function () { done(true); }).catch(function () { done(false); });
+      } else {
+        done(false);
+      }
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

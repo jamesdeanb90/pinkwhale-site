@@ -1,5 +1,5 @@
-@font-face{font-family:"Poppins";font-weight:800;font-display:swap;src:url(fonts/poppins-800.woff) format("woff")}
-@font-face{font-family:"Nunito";font-weight:200 1000;font-display:swap;src:url(fonts/nunito.woff) format("woff")}
+@font-face{font-family:"Poppins";font-weight:800;font-display:swap;src:url(/fonts/poppins-800.woff) format("woff")}
+@font-face{font-family:"Nunito";font-weight:200 1000;font-display:swap;src:url(/fonts/nunito.woff) format("woff")}
 :root{
   --navy:#07040e;--navy-mid:#100818;--card:#140c1c;--tile:#1a1024;
   --pale:#ffc2e4;--pink:#ff6fb5;--hot:#ff3d9a;--deep:#c81f7f;--glow:#ff7ac2;--magenta:#e535c8;
@@ -157,3 +157,23 @@ body{background-attachment:fixed}
 .charity-list li::before{content:"♥";flex:0 0 28px;height:28px;display:grid;place-items:center;border-radius:50%;background:#c81f7f;color:var(--cream);font-size:.85rem;border:2px solid var(--cream)}
 @media (min-width:760px){.charity{grid-column:1/-1}}
 .badge{display:inline-flex;align-items:center;gap:6px;margin-bottom:10px;padding:6px 12px;border-radius:999px;background:#c81f7f;color:var(--cream);border:2px solid var(--cream);font:800 .85rem/1 var(--display);text-transform:uppercase;letter-spacing:.08em;box-shadow:3px 3px 0 var(--hot);transform:rotate(-2deg)}
+
+/* /app/ page: compact hero, single-column list, CA copy button */
+.app-hero{padding-top:22px;padding-bottom:8px}
+.app-hero .hero-panel{display:block;padding:28px 20px 26px}
+.app-hero .hero-whale{width:min(42vw,160px);margin:16px 0 12px}
+.app-hero h1{font-size:clamp(1.8rem,8vw,3.4rem);text-transform:uppercase}
+.app-hero .note{margin:14px 0 0}
+.app-hero .hero-actions{margin-top:16px}
+.app-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.app-list li{background:var(--tile);border:2px solid var(--ink);border-left:5px solid var(--hot);border-radius:12px;padding:12px 14px;color:var(--muted);font-size:1rem;line-height:1.4}
+.app-list b{display:block;font-family:var(--display);color:var(--cream);font-size:1.05rem}
+.app-list .soon{display:inline-block;margin-top:2px;font:800 .7rem/1 var(--display);text-transform:uppercase;letter-spacing:.08em;color:var(--pale);border:2px solid var(--pink);border-radius:999px;padding:4px 8px}
+.mint-copy{display:grid;gap:10px}
+.copy-btn{min-height:44px;width:100%;padding:10px 16px;border-radius:12px;border:2px solid var(--cream);background:var(--hot);color:var(--cream);font:800 1rem var(--display);cursor:pointer}
+.copy-btn:hover{background:var(--deep)}
+.copy-btn:active{transform:translate(2px,2px)}
+@media (min-width:760px){
+  .app-hero .hero-panel{padding:36px 40px}
+  .app-hero .hero-whale{width:160px}
+}
